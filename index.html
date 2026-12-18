@@ -104,6 +104,12 @@ footer{
   font-size:12px;color:var(--muted);
 }
 footer .dot{color:var(--gold);margin:0 6px}
+footer .legal{
+  display:inline-flex;align-items:center;min-height:44px;padding:0 10px;
+  color:var(--green-2);text-decoration:none;font-weight:600;font-size:12.5px;
+}
+footer .legal:hover{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+@media (prefers-color-scheme:dark){footer .legal{color:var(--gold-2)}}
 @media (prefers-color-scheme:dark){
   :root{
     --bg:#0a1a15;--surface:#12271f;--ink:#f0ecdf;--ink-soft:#d8d3c5;
@@ -153,6 +159,7 @@ footer .dot{color:var(--gold);margin:0 6px}
 
   <footer>
     <span>2026</span><span class="dot">•</span><span>من غير حسابات ولا تسجيل</span>
+    <div><a class="legal" href="/sakinah/privacy.html">سياسة الخصوصية</a></div>
   </footer>
 
 </main>
